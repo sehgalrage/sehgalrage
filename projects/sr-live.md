@@ -1,26 +1,25 @@
-# SR Live
+# SR Live: my trading terminal
 
-A trading terminal for Indian index options and MCX commodities. It connects to brokers, shows live charts, and places and manages real orders.
+I designed SR Live to place trades and manage their risk in live markets, for Indian index options and MCX commodities. It can send real orders or run in paper mode.
 
-## What it does
+## What I use it for
 
-- **Charts and orders in one place.** Trades can be planned, placed and adjusted from the chart.
-- **Manages a trade after entry.** Stops, targets, partial exits and overnight protection are handled by the terminal.
-- **Works with several brokers.** One order layer sits over different broker APIs.
-- **Live and paper modes.** New ideas can run without real money first.
-- **Trade journal and alerts.** Closed trades are recorded, and Telegram messages report important events.
+- **Planning trades from the chart**, with entry, stop and target set together
+- **Managing open trades** with stops, targets and partial exits
+- **Protecting overnight positions** when the market is closed
+- **Trying ideas on paper** before risking money
+- **Reviewing trades** in a journal, with alerts for important events
 
-## Engineering
+## Risk lessons built into it
 
-- Node.js and Express server with a plain JavaScript front end
-- Runs on an AWS Linux server, reached over a private network
-- Automated test suite (187 tests in December 2026), run on a separate copy that never touches live orders
-- Careful releases: staged copy, backup, file comparison, tests, then a restart outside market hours
+- **Late signals are skipped.** If data is slow, an old signal should not become a new trade.
+- **A connected price feed can still be silent.** The terminal checks that prices are really arriving.
+- **Changes wait for the market to close.** They are tested on a separate copy that cannot send real orders.
 
-## A problem I solved
+## My role
 
-The live price feed once showed "connected" but sent no prices. The cause was a broker library that kept using the previous day's login. The fix, covered by new automated tests, gives each login a fresh connection, adds a watchdog that rebuilds a silent feed, and blocks entries on signals that arrive late.
+I set the trading workflow and the risk rules. The code was written with AI tools.
 
-*The source code is private because the terminal trades real money.*
+*The source code is private because the terminal can trade real money.*
 
 [← Back to profile](../README.md)

@@ -1,18 +1,12 @@
-# Hi, I'm Sudhanshu 👋
+# Sudhanshu | Trading and Quant Research
 
-I build trading software and test trading ideas for Indian index options (NIFTY, SENSEX) and commodities. My work covers the whole path: research, testing, risk control and live order execution.
+I research, test and trade rule-based ideas in Indian index options (NIFTY, SENSEX). I also study commodities. My focus is on risk-reward, realistic costs and knowing when a good-looking result is only luck.
 
-## What I've built
+**Looking for:** Trader or Quantitative Researcher roles at trading firms, quant firms and hedge funds.
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[SR Live](projects/sr-live.md)** | A trading terminal that places and manages real orders, running on a cloud server | Node.js, Express, JavaScript, broker APIs, AWS |
-| **[SR Smart](projects/sr-smart.md)** | A research platform that finds, tests and challenges trading ideas on historical data | Node.js, Express, JavaScript, market-data APIs |
-| **[Strategy research](projects/strategy-results.md)** | Two rule-based index-options strategies, tested trade by trade | SR Smart |
+## Strategy research
 
-## Strategy results at a glance
-
-Backtested on past market data, after estimated charges and slippage. **These are not live trading results.**
+Two rule-based index-options strategies, backtested on past market data after estimated charges and slippage. **These are not live trading results.**
 
 | | Expiry RR | Positional |
 |---|---:|---:|
@@ -21,13 +15,24 @@ Backtested on past market data, after estimated charges and slippage. **These ar
 | Average win : average loss | 1.96 : 1 | 2.33 : 1 |
 | Average result per trade | +0.65R | +0.58R |
 | Profit factor | 2.86 | 2.06 |
+| Largest fall from a peak | 4.3R | 14.0R |
 
-*1R is the amount risked on a trade. [How these were measured, and their limits](projects/strategy-results.md).*
+*1R is the amount risked on a trade. [Full results, method and limits](projects/strategy-results.md).*
 
-## Skills shown here
+## How I approach trading
 
-- **Software:** Node.js, Express, JavaScript, REST APIs, live data feeds, automated testing, Linux and AWS deployment
-- **Trading:** index options, order management, position sizing, stop and target handling, overnight risk
-- **Research:** backtesting, tests on unseen data, realistic trading costs, checks for luck and overfitting
+- **Risk first.** Every trade has a defined risk before entry, and results are measured in R, not rupees.
+- **Costs included.** Brokerage, taxes, exchange fees and slippage come off before I judge a result.
+- **Doubt the backtest.** I look for luck, hindsight and overfitting, and I state the limits of my results.
+- **Plan the exit.** Stops, targets, overnight risk and system failures are part of the trade plan.
 
-I use AI coding tools in development. The source code and strategy rules are private, and I'm happy to give a walkthrough of the software.
+## Tools I designed for my trading
+
+| Tool | What I use it for |
+|---|---|
+| **[SR Smart](projects/sr-smart.md)** | Researching and testing trading ideas on historical data |
+| **[SR Live](projects/sr-live.md)** | Placing trades and managing their risk in live markets |
+
+I come from trading, not software. I decided what these tools should do, set their trading and risk rules, and used AI tools to write the code.
+
+Strategy rules and source code are private. I'm happy to discuss my research process and walk through the tools.
