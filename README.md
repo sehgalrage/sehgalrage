@@ -1,4 +1,4 @@
-# Sudhanshu | Trading and Quant Research
+# Sudhanshu Sehgal | Trading & Quantitative Research
 
 I research, test and trade rule-based ideas in Indian index options (NIFTY, SENSEX). I also study commodities. My focus is on risk-reward, realistic costs and knowing when a good-looking result is only luck.
 
