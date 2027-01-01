@@ -1,8 +1,12 @@
 # Sudhanshu Sehgal | Trading & Quantitative Research
 
-I research, test and trade rule-based ideas in Indian index options (NIFTY, SENSEX). I also study commodities. My focus is on risk-reward, realistic costs and knowing when a good-looking result is only luck.
+I trade Indian index options, mainly as a seller on expiry days, and research rule-based strategies for NIFTY and SENSEX. My focus is on risk-reward, realistic costs and knowing when a good-looking result is only luck.
 
-**Looking for:** Trader or Quantitative Researcher roles at trading firms, quant firms and hedge funds.
+- **Live trading:** January 2024 to July 2026, more than 300 expiry days across NIFTY, BANK NIFTY, FINNIFTY, MIDCAP NIFTY and SENSEX
+- **Research:** expiry-day and weekly positional options-selling strategies, since August 2026
+- **Education:** B.Sc. (Hons) Mathematics, First Class
+- **Certifications:** EPAT (QuantInsti), NISM Series VIII: Equity Derivatives
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/sudhanshu-sehgal-95375a1a0/)
 
 ## Strategy research
 
