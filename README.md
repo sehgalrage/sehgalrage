@@ -5,7 +5,7 @@ I trade Indian index options, mainly as a seller on expiry days, and research ru
 - **Live trading:** January 2024 to July 2026, more than 300 expiry days across NIFTY, BANK NIFTY, FINNIFTY, MIDCAP NIFTY and SENSEX
 - **Research:** expiry-day and weekly positional options-selling strategies, since August 2026
 - **Education:** B.Sc. (Hons) Mathematics, First Class
-- **Certifications:** EPAT (QuantInsti), NISM Series VIII: Equity Derivatives
+- **Certifications:** EPAT (QuantInsti), NISM Series VIII: Equity Derivatives, Oracle Data Science Professional, Oracle Analytics Cloud
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/sudhanshu-sehgal-95375a1a0/)
 
 ## Strategy research
@@ -31,6 +31,8 @@ Two rule-based index-options strategies, backtested on past market data after es
 - **Plan the exit.** Stops, targets, overnight risk and system failures are part of the trade plan.
 
 ## Tools I designed for my trading
+
+Both started in September 2026.
 
 | Tool | What I use it for |
 |---|---|
